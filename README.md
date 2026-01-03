@@ -1,2 +1,1 @@
-# Sikkim-shield
-Sikkim shield
+git init
